@@ -1,0 +1,39 @@
+# Źródła materiałów
+
+## Materiały Juliana Sienkiewicza
+
+Głównym źródłem programu laboratoriów są materiały **Juliana Sienkiewicza** do kursu **„Eksploracja Tekstu i Analiza Danych On-line”**. Obejmują wprowadzenia do narzędzi, przykłady i zadania, do których odwołują się nasze notatniki. [Strona kursu](https://server902672.nazwa.pl/jsienkiewicz/TEXT/) · [Strona autora](https://jsienkiewicz.pl/) · [Zadania](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/zad.html)
+
+| Nasz blok | Odpowiednie materiały źródłowe |
+|---|---|
+| 01 · podstawy przetwarzania tekstu | [Laboratorium 1](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_01.html) |
+| 02 · TF-IDF, spaCy i tmtoolkit | [Laboratorium 2](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_02.html) |
+| 03 · prawa Zipfa i Heapa | [Laboratorium 3](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_03.html) |
+| 04 · n-gramy i sieci słów | [Laboratorium 4](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_04.html) |
+| 05 · sentyment słownikowy i POS | [Laboratorium 5](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_05.html) |
+| 06 · WordNet i uczenie pod nadzorem | [Laboratorium 6](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_06.html) |
+| TM · modelowanie tematów | [Laboratorium 7](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_07.html) i [BERTopic z laboratorium 8](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_08.html) |
+| EMB · embeddingi utworów | Temat Word2Vec z [laboratorium 8](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_08.html), przykład muzyczny z książki opisanej poniżej |
+
+Za przygotowanie adaptacji do tych zajęć odpowiada **Jan Piotrowski**. Zmieniono przebieg ćwiczeń, dodano pytania interpretacyjne, przygotowano warianty ćwiczebne i wzorcowe oraz dostosowano kod do używanych środowisk. Źródła i szczegóły zmian są również opisane w końcowych sekcjach notatników.
+
+## Hands-On Large Language Models
+
+Ćwiczenie Word2Vec na playlistach nawiązuje do przykładu rekomendacji utworów z rozdziału 2 książki **Hands-On Large Language Models** autorstwa **Jaya Alammara i Maartena Grootendorsta**. Korzysta z tego samego zbioru YES i adresów danych wskazanych przez autorów. Repozytorium źródłowe jest udostępnione na licencji Apache 2.0, której kopię zachowano w `third_party/HandsOnLLMs-LICENSE`. [Notebook autorów](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models/blob/main/chapter02/Chapter%202%20-%20Tokens%20and%20Token%20Embeddings.ipynb) · [Licencja](third_party/HandsOnLLMs-LICENSE)
+
+## Teksty, korpusy i leksykony
+
+- **Project Gutenberg** — wydania książek analizowanych w laboratoriach. Ich identyfikatory, adresy i informacje o wydaniu znajdują się w notatnikach oraz danych. [Projekt Gutenberg](https://www.gutenberg.org/)
+- **Wolne Lektury** — utwory Mickiewicza i Słowackiego wykorzystane w przykładzie TF-IDF. [Wolne Lektury](https://wolnelektury.pl/)
+- **NLTK** — korpus mów inauguracyjnych, listy słów funkcyjnych, tokenizatory, WordNet i słownik Hu–Liu. [Korpusy NLTK](https://www.nltk.org/howto/corpus.html) · [WordNet](https://www.nltk.org/howto/wordnet.html)
+- **NRC / Saif M. Mohammad i Peter D. Turney** — leksykon skojarzeń emocjonalnych używany w laboratorium 5, w wersji dołączonej do NRCLex 3.0.0. [NRC Emotion Lexicon i warunki użycia](https://www.saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm)
+- **Amy Beth Warriner, Victor Kuperman i Marc Brysbaert** — oceny walencji i pobudzenia słów angielskich. [Publikacja z 2013 r.](https://doi.org/10.3758/s13428-012-0314-x)
+- **Forum BBC** — zbiór `data_bbc.csv` udostępniony w materiałach Juliana Sienkiewicza. Opis źródłowy podaje automatyczne pochodzenie etykiet. [Laboratorium opisujące dane](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_06.html)
+- **Pilot modelowania tematów przygotowany przez prowadzącego** — próbka wiadomości RMF24, TVP Info i Zero.pl. Pochodzenie dokumentów, zakres fragmentów i informacje o przetwarzaniu zawiera paczka danych używana przez notatnik.
+
+Informacje o autorach, cytowaniu i warunkach korzystania z poszczególnych zasobów znajdują się w podanych źródłach, opisach danych i zachowanych plikach licencyjnych.
+
+
+## Kopie danych
+
+Trzy pliki z serwera Juliana Sienkiewicza używane przez przygotowane ćwiczenia zachowano w katalogu `data/julian_sienkiewicz/`. Są to niezmienione kopie pobranych plików, z adresami i sumami kontrolnymi w manifeście. [Opis danych](data/README.md) · [Manifest](data/manifest.json)

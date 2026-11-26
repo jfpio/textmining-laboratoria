@@ -1,0 +1,9 @@
+[project]
+name = "textmining"
+version = "0.1.0"
+description = "Laboratoria z eksploracji tekstu i analizy danych w Google Colab"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "notebook>=7.6.3",
+]

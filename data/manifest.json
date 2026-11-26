@@ -1,0 +1,46 @@
+{
+  "source_course": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/",
+  "source_author": "Julian Sienkiewicz",
+  "description": "Niezmienione kopie trzech plików z serwera źródłowego używanych w przygotowanych laboratoriach.",
+  "files": [
+    {
+      "file": "julian_sienkiewicz/inwokacja.txt",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/inwokacja.txt",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/inwokacja.txt",
+      "retrieved_at": "2026-11-26",
+      "encoding": "UTF-8",
+      "bytes": 197,
+      "sha256": "7ca3ebb28b50838205b709b5f8dc92e215125562bd5305ff659c4f4244e4be9f",
+      "description": "Inwokacja do Pana Tadeusza Adama Mickiewicza",
+      "laboratories": [
+        "01"
+      ]
+    },
+    {
+      "file": "julian_sienkiewicz/Ratings_Warriner_et_al.csv",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/Ratings_Warriner_et_al.csv",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/Ratings_Warriner_et_al.csv",
+      "retrieved_at": "2026-11-26",
+      "encoding": "UTF-8",
+      "bytes": 3736801,
+      "sha256": "85f6d7e35069b0eff3d9d88c4dbe08e6ae7dbdb81eac64be3f89ed0f5079d8e3",
+      "description": "Oceny walencji, pobudzenia i dominacji słów angielskich; Warriner, Kuperman i Brysbaert (2013)",
+      "laboratories": [
+        "05"
+      ]
+    },
+    {
+      "file": "julian_sienkiewicz/data_bbc.csv",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/data_bbc.csv",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/data_bbc.csv",
+      "retrieved_at": "2026-11-26",
+      "encoding": "ISO-8859-1",
+      "bytes": 4986667,
+      "sha256": "04e96d36ef10ddd845fffb8a41af5fbe96f3b5c5d9a1bab104fe83b4b8c5cbf9",
+      "description": "Wpisy forum BBC z etykietami emo nadanymi automatycznie według opisu laboratorium źródłowego",
+      "laboratories": [
+        "06"
+      ]
+    }
+  ]
+}
