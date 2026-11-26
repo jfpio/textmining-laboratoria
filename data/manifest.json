@@ -1,8 +1,61 @@
 {
   "source_course": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/",
   "source_author": "Julian Sienkiewicz",
-  "description": "Niezmienione kopie trzech plików z serwera źródłowego używanych w przygotowanych laboratoriach.",
+  "description": "Kopie wszystkich korpusów, leksykonów i modeli językowych używanych przez notatniki repozytorium.",
   "files": [
+    {
+      "file": "embeddings/song_hash.txt",
+      "source_url": "https://storage.googleapis.com/maps-premium/dataset/yes_complete/song_hash.txt",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/embeddings/song_hash.txt",
+      "retrieved_at": "2026-11-26",
+      "bytes": 2891781,
+      "sha256": "2cc3f2d3b8b57ffef97dda5c02b6034394858ad6464ac972f47fe4e7f5a78d3d",
+      "description": "Oryginalny zbiór YES z przykładu Hands-On Large Language Models: song_hash.txt",
+      "laboratories": [
+        "EMB"
+      ],
+      "encoding": "UTF-8"
+    },
+    {
+      "file": "embeddings/train.txt",
+      "source_url": "https://storage.googleapis.com/maps-premium/dataset/yes_complete/train.txt",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/embeddings/train.txt",
+      "retrieved_at": "2026-11-26",
+      "bytes": 10825402,
+      "sha256": "71e70f024a28f7ac4126c78127ceda38954c2ff05945291ab33aabc72d53d882",
+      "description": "Oryginalny zbiór YES z przykładu Hands-On Large Language Models: train.txt",
+      "laboratories": [
+        "EMB"
+      ],
+      "encoding": "UTF-8"
+    },
+    {
+      "file": "julian_sienkiewicz/Ratings_Warriner_et_al.csv",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/Ratings_Warriner_et_al.csv",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/Ratings_Warriner_et_al.csv",
+      "retrieved_at": "2026-11-26",
+      "encoding": "UTF-8",
+      "bytes": 3736801,
+      "sha256": "85f6d7e35069b0eff3d9d88c4dbe08e6ae7dbdb81eac64be3f89ed0f5079d8e3",
+      "description": "Oceny walencji, pobudzenia i dominacji słów angielskich; Warriner, Kuperman i Brysbaert (2013)",
+      "laboratories": [
+        "05"
+      ],
+      "usage": "source_backup"
+    },
+    {
+      "file": "julian_sienkiewicz/data_bbc.csv",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/data_bbc.csv",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/data_bbc.csv",
+      "retrieved_at": "2026-11-26",
+      "encoding": "ISO-8859-1",
+      "bytes": 4986667,
+      "sha256": "04e96d36ef10ddd845fffb8a41af5fbe96f3b5c5d9a1bab104fe83b4b8c5cbf9",
+      "description": "Wpisy forum BBC z etykietami emo nadanymi automatycznie według opisu laboratorium źródłowego",
+      "laboratories": [
+        "06"
+      ]
+    },
     {
       "file": "julian_sienkiewicz/inwokacja.txt",
       "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/inwokacja.txt",
@@ -17,29 +70,200 @@
       ]
     },
     {
-      "file": "julian_sienkiewicz/Ratings_Warriner_et_al.csv",
-      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/Ratings_Warriner_et_al.csv",
-      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/Ratings_Warriner_et_al.csv",
+      "file": "lab01/dane_lab01.zip",
+      "source_url": "local/archive/laboratorium_01_colab.ipynb",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab01/dane_lab01.zip",
       "retrieved_at": "2026-11-26",
-      "encoding": "UTF-8",
-      "bytes": 3736801,
-      "sha256": "85f6d7e35069b0eff3d9d88c4dbe08e6ae7dbdb81eac64be3f89ed0f5079d8e3",
-      "description": "Oceny walencji, pobudzenia i dominacji słów angielskich; Warriner, Kuperman i Brysbaert (2013)",
+      "bytes": 1056894,
+      "sha256": "944502fc8e5cc2f2ba9433bdc88d886e1d0e2757542e8f95880f5f25a0c0c284",
+      "description": "Dokładna paczka wcześniej osadzona w laboratorium 1: teksty, stopwords i korpusy NLTK.",
+      "laboratories": [
+        "01"
+      ]
+    },
+    {
+      "file": "lab02/News100.zip",
+      "source_url": "https://files.pythonhosted.org/packages/59/99/8193f25605b747177322c7f07f194a090a80ef6f1e66cb347d96aa9f51da/tmtoolkit-0.12.0-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab02/News100.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 147644,
+      "sha256": "153672a57ee612059e537ded50e405422cead591fb3e46d23a30ac717c0f38b8",
+      "description": "Korpus en-News100 z tmtoolkit 0.12.0, z oryginalnymi kolumnami i tekstami.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "lab02/poems.json",
+      "source_url": "https://wolnelektury.pl/",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab02/poems.json",
+      "retrieved_at": "2026-11-26",
+      "bytes": 6778,
+      "sha256": "ec35d41e6c1fcb73cede126e8274623e9a8892e9d7830eddd6443b88f2370cb3",
+      "description": "Cztery utwory z Wolnych Lektur, w wersji użytej do obliczeń TF-IDF.",
+      "laboratories": [
+        "02"
+      ],
+      "encoding": "UTF-8"
+    },
+    {
+      "file": "lab02/tmtoolkit-0.12.0-py3-none-any.whl",
+      "source_url": "https://files.pythonhosted.org/packages/59/99/8193f25605b747177322c7f07f194a090a80ef6f1e66cb347d96aa9f51da/tmtoolkit-0.12.0-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab02/tmtoolkit-0.12.0-py3-none-any.whl",
+      "retrieved_at": "2026-11-26",
+      "bytes": 10545649,
+      "sha256": "f18c68ef0676377714a6fe87d1822903f3c3493cc64437d1da7964ec3f68b2b5",
+      "description": "Oryginalny wheel tmtoolkit potrzebny do zbudowania poprawki używanej w laboratorium 2.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "lab03/corpus.json.gz",
+      "source_url": "local/archive/laboratorium_03_colab.ipynb",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab03/corpus.json.gz",
+      "retrieved_at": "2026-11-26",
+      "bytes": 5736308,
+      "sha256": "4b7f9a75180a3b5194b0430e51a969fb189ad59edb1e31efaa86a77daefb3733",
+      "description": "Dokładny JSON wcześniej osadzony w laboratorium 03, skompresowany gzip.",
+      "laboratories": [
+        "03",
+        "04"
+      ],
+      "encoding": "UTF-8 po rozpakowaniu gzip"
+    },
+    {
+      "file": "lab04/corpus.json.gz",
+      "source_url": "local/archive/laboratorium_04_colab.ipynb",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab04/corpus.json.gz",
+      "retrieved_at": "2026-11-26",
+      "bytes": 686007,
+      "sha256": "e0a0ff40bf10a2600fdb3a76dcc4b5c24e3096d785bf2792a2ef2c0706234cde",
+      "description": "Dokładny JSON wcześniej osadzony w laboratorium 04, skompresowany gzip.",
+      "laboratories": [
+        "04"
+      ],
+      "encoding": "UTF-8 po rozpakowaniu gzip"
+    },
+    {
+      "file": "lab05/dane_lab05.zip",
+      "source_url": "local/archive/materialy_zrodlowe/lab05/manifest.json",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab05/dane_lab05.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 1095980,
+      "sha256": "882fb7dbee4f99e6279896479db5135a0d7dd9b26bf35feccc87d4485a39fe97",
+      "description": "Paczka tekstów i leksykonów używana w laboratorium sentymentu; identyczna z wcześniejszą paczką na Drive.",
       "laboratories": [
         "05"
       ]
     },
     {
-      "file": "julian_sienkiewicz/data_bbc.csv",
-      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/data_bbc.csv",
-      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/julian_sienkiewicz/data_bbc.csv",
+      "file": "models/spacy/en_core_web_sm-3.7.1-py3-none-any.whl",
+      "source_url": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/models/spacy/en_core_web_sm-3.7.1-py3-none-any.whl",
       "retrieved_at": "2026-11-26",
-      "encoding": "ISO-8859-1",
-      "bytes": 4986667,
-      "sha256": "04e96d36ef10ddd845fffb8a41af5fbe96f3b5c5d9a1bab104fe83b4b8c5cbf9",
-      "description": "Wpisy forum BBC z etykietami emo nadanymi automatycznie według opisu laboratorium źródłowego",
+      "bytes": 12803381,
+      "sha256": "86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889",
+      "description": "Oryginalny model spaCy używany przez wariant instalacyjny laboratorium 2.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "models/spacy/en_core_web_sm-3.8.0-py3-none-any.whl",
+      "source_url": "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/models/spacy/en_core_web_sm-3.8.0-py3-none-any.whl",
+      "retrieved_at": "2026-11-26",
+      "bytes": 12806118,
+      "sha256": "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85",
+      "description": "Oryginalny model spaCy używany przez wariant instalacyjny laboratorium 2.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "models/spacy/pl_core_news_sm-3.7.0-py3-none-any.whl",
+      "source_url": "https://github.com/explosion/spacy-models/releases/download/pl_core_news_sm-3.7.0/pl_core_news_sm-3.7.0-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/models/spacy/pl_core_news_sm-3.7.0-py3-none-any.whl",
+      "retrieved_at": "2026-11-26",
+      "bytes": 20214501,
+      "sha256": "94fd294e49f87fccf863f2792a1d89be1a0fd0a3c549790b2c8338ac304bee36",
+      "description": "Oryginalny model spaCy używany przez wariant instalacyjny laboratorium 2.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "models/spacy/pl_core_news_sm-3.8.0-py3-none-any.whl",
+      "source_url": "https://github.com/explosion/spacy-models/releases/download/pl_core_news_sm-3.8.0/pl_core_news_sm-3.8.0-py3-none-any.whl",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/models/spacy/pl_core_news_sm-3.8.0-py3-none-any.whl",
+      "retrieved_at": "2026-11-26",
+      "bytes": 20213213,
+      "sha256": "9b536db854b0cdb9132a74f68b392b8112ab6030f971bb03282462362a940dbb",
+      "description": "Oryginalny model spaCy używany przez wariant instalacyjny laboratorium 2.",
+      "laboratories": [
+        "02"
+      ]
+    },
+    {
+      "file": "nltk/averaged_perceptron_tagger_eng.zip",
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/taggers/averaged_perceptron_tagger_eng.zip",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/nltk/averaged_perceptron_tagger_eng.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 1539115,
+      "sha256": "6025f530624335c67d6547d44757b357b4e79bae030a0383e9887a92c1718f0b",
+      "description": "Oryginalny zasób NLTK: averaged_perceptron_tagger_eng.zip",
+      "laboratories": [
+        "05"
+      ]
+    },
+    {
+      "file": "nltk/punkt_tab.zip",
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/tokenizers/punkt_tab.zip",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/nltk/punkt_tab.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 4319076,
+      "sha256": "e57f64187974277726a3417ca6f181ec5403676c717672eef6a748a7b20e0106",
+      "description": "Oryginalne parametry tokenizacji punkt_tab NLTK.",
+      "laboratories": [
+        "01",
+        "05"
+      ]
+    },
+    {
+      "file": "nltk/universal_tagset.zip",
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/taggers/universal_tagset.zip",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/nltk/universal_tagset.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 19095,
+      "sha256": "d490e1ae8f5625dcdfdda04be15c22a2aade8c2561a36a61edcdf0c7d6aa8352",
+      "description": "Oryginalny zasób NLTK: universal_tagset.zip",
+      "laboratories": [
+        "05"
+      ]
+    },
+    {
+      "file": "nltk/wordnet.zip",
+      "source_url": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/wordnet.zip",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/nltk/wordnet.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 10775600,
+      "sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "description": "Oryginalny zasób NLTK: wordnet.zip",
       "laboratories": [
         "06"
+      ]
+    },
+    {
+      "file": "topic_modelling/dane_topic_modelling_TK.zip",
+      "source_url": "local/archive/dane_topic_modelling_TK.zip",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/topic_modelling/dane_topic_modelling_TK.zip",
+      "retrieved_at": "2026-11-26",
+      "bytes": 1229120,
+      "sha256": "9d998b7f8b7f43b86a16d89b9b0522c5850f81d996425a3032e4de824334d5fb",
+      "description": "Paczka pilota prowadzącego: fragmenty wiadomości, lematy, embeddingi i kod eksploratorów. Wersja 7 aktualizuje opis dystrybucji; dane analityczne są takie same jak w wersji 6. Kod mapy pyLDAvis używa symetrycznego solvera eigh dla zgodności z nowszym NumPy.",
+      "laboratories": [
+        "TM"
       ]
     }
   ]

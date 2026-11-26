@@ -36,4 +36,6 @@ Informacje o autorach, cytowaniu i warunkach korzystania z poszczególnych zasob
 
 ## Kopie danych
 
-Trzy pliki z serwera Juliana Sienkiewicza używane przez przygotowane ćwiczenia zachowano w katalogu `data/julian_sienkiewicz/`. Są to niezmienione kopie pobranych plików, z adresami i sumami kontrolnymi w manifeście. [Opis danych](data/README.md) · [Manifest](data/manifest.json)
+Wszystkie dane i modele językowe używane przez notatniki zachowano w katalogu `data/`, z adresami źródłowymi i sumami kontrolnymi w manifeście. Trzy oryginalne pliki z serwera Juliana Sienkiewicza są w `data/julian_sienkiewicz/`. [Opis danych](data/README.md) · [Manifest](data/manifest.json)
+
+Modele spaCy są kopiami oficjalnych plików wheel z repozytorium explosion/spacy-models. Ich metadane i licencje pozostają w plikach. Zasoby NLTK zachowano w oryginalnych archiwach. News100 wyodrębniono z oficjalnego tmtoolkit 0.12.0. [Modele spaCy](https://github.com/explosion/spacy-models) · [Zasoby NLTK](https://github.com/nltk/nltk_data) · [tmtoolkit](https://pypi.org/project/tmtoolkit/0.12.0/)

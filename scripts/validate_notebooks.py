@@ -73,8 +73,8 @@ def check_data():
     """Verify original bytes, CSV schemas and notebook download checksums."""
     manifest = json.loads((ROOT / 'data/manifest.json').read_text(encoding='utf-8'))
     entries = {Path(entry['file']).name: entry for entry in manifest['files']}
-    assert set(entries) == {'inwokacja.txt', 'Ratings_Warriner_et_al.csv', 'data_bbc.csv'}
-    for entry in entries.values():
+    assert {'inwokacja.txt', 'Ratings_Warriner_et_al.csv', 'data_bbc.csv', 'dane_lab01.zip', 'dane_lab05.zip', 'dane_topic_modelling_TK.zip', 'train.txt', 'song_hash.txt'}.issubset(entries)
+    for entry in manifest['files']:
         path = ROOT / 'data' / entry['file']
         data = path.read_bytes()
         assert len(data) == entry['bytes'] and hashlib.sha256(data).hexdigest() == entry['sha256'], f'Niezgodna kopia {path.name}.'
@@ -91,16 +91,41 @@ def check_data():
     for folder in (STUDENT_DIR, REFERENCE_DIR):
         notebook = nbformat.read(folder / ('laboratorium_06_colab.ipynb' if folder == STUDENT_DIR else 'laboratorium_06_wzorcowe.ipynb'), as_version=4)
         source = next(cell.source for cell in notebook.cells if cell.id == 'data')
-        assert entries['data_bbc.csv']['mirror_url'] in source
+        assert entries['data_bbc.csv']['file'] in source
         assert entries['data_bbc.csv']['sha256'] in source
-    return len(entries)
+    import gzip
+    import zipfile
+    for entry in manifest['files']:
+        path = ROOT / 'data' / entry['file']
+        if path.suffix == '.gz':
+            json.loads(gzip.decompress(path.read_bytes()))
+        if path.suffix == '.zip':
+            with zipfile.ZipFile(path) as archive:
+                assert archive.testzip() is None, f'Uszkodzone archiwum {path.name}.'
+                manifest_names = [name for name in archive.namelist() if name.endswith('/manifest.json') or name == 'manifest.json']
+                for manifest_name in manifest_names:
+                    package = json.loads(archive.read(manifest_name))
+                    prefix = manifest_name.removesuffix('manifest.json')
+                    for filename, digest in package.get('sha256', {}).items():
+                        assert hashlib.sha256(archive.read(prefix + filename)).hexdigest() == digest
+    all_sources = '\n'.join(cell.source for folder in (STUDENT_DIR, REFERENCE_DIR) for file in folder.glob('*.ipynb') for cell in nbformat.read(file, as_version=4).cells if cell.cell_type == 'code')
+    for forbidden in ('gdown.download', 'nltk.download', 'storage.googleapis.com', 'PAKIET_B64', '_dane_b64', 'from_builtin_corpus'):
+        assert forbidden not in all_sources, f'Pozostało stare wczytywanie danych: {forbidden}.'
+    for entry in manifest['files']:
+        assert entry['sha256'] in all_sources or entry.get('usage') == 'source_backup', f'Brak sumy kontrolnej zasobu w notatnikach: {entry["file"]}.'
+    helper = (ROOT / 'scripts/data_access.py').read_text().strip()
+    for folder in (STUDENT_DIR, REFERENCE_DIR):
+        for file in folder.glob('*.ipynb'):
+            first_code = next(cell for cell in nbformat.read(file, as_version=4).cells if cell.cell_type == 'code')
+            assert helper in first_code.source, f'Niespójny kod dostępu do danych w {file.name}.'
+    return len(manifest['files'])
 
 
 def main():
     students, references = check_notebooks()
     check_links(students)
     data_count = check_data()
-    print(f'Sprawdzono {len(students)} notatników ćwiczebnych, {len(references)} wzorcowych i {data_count} kopie danych.')
+    print(f'Sprawdzono {len(students)} notatników ćwiczebnych, {len(references)} wzorcowych i {data_count} zasobów danych.')
     print('Format, składnia, linki, pary notatników oraz sumy kontrolne są poprawne.')
 
 

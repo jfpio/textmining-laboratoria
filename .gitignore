@@ -19,6 +19,7 @@ wheels/
 /dane_lab05.zip
 /dane_topic_modelling_TK.zip
 /laboratorium_01_dane/
+/dane_lab02/
 /_dane_topic_modelling/
 /wyniki_*/
 /wyniki_*.zip
@@ -26,6 +27,10 @@ notebooks/**/data_bbc.csv
 notebooks/**/dane_lab05.zip
 notebooks/**/dane_topic_modelling_TK.zip
 notebooks/**/laboratorium_01_dane/
+notebooks/**/dane_lab02/
 notebooks/**/_dane_topic_modelling/
 notebooks/**/wyniki_*/
 notebooks/**/wyniki_*.zip
+
+# Downloaded notebook data cache
+.textmining-data/

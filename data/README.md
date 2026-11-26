@@ -1,13 +1,32 @@
-# Dane z materiałów Juliana Sienkiewicza
+# Dane i modele językowe
 
-Kopie plików udostępnionych w materiałach kursu **„Eksploracja Tekstu i Analiza Danych On-line”**. Zachowano oryginalne bajty, kodowania i nazwy plików. Kopie pobrano 26 listopada 2026 r., aby ćwiczenia mogły korzystać z danych także po zmianie lub wyłączeniu domeny źródłowej. [Materiały Juliana Sienkiewicza](https://server902672.nazwa.pl/jsienkiewicz/TEXT/)
+Katalog zawiera wszystkie korpusy, leksykony i modele językowe potrzebne do przygotowanych ćwiczeń. Notatniki korzystają z plików lokalnego klonu lub pobierają ich kopie z tego repozytorium do pamięci podręcznej `.textmining-data`. Każde pobranie jest sprawdzane przez SHA-256. Biblioteki Pythona są instalowane przez pip.
 
-| Plik | Zawartość | Laboratorium |
+| Katalog | Zawartość | Blok |
 |---|---|---|
-| [inwokacja.txt](julian_sienkiewicz/inwokacja.txt) | Inwokacja do *Pana Tadeusza* Adama Mickiewicza | 01 |
-| [Ratings_Warriner_et_al.csv](julian_sienkiewicz/Ratings_Warriner_et_al.csv) | Oryginalna tabela ocen słów angielskich | 05 |
-| [data_bbc.csv](julian_sienkiewicz/data_bbc.csv) | 8867 wpisów forum BBC z kolumnami `doc`, `text`, `emo` | 06 |
+| [julian_sienkiewicz](julian_sienkiewicz) | Inwokacja, pełna tabela Warriner i współautorów, wpisy BBC | 01, 05, 06 |
+| [lab01](lab01) | Paczka tekstów, stopwords i korpusów NLTK, wcześniej osadzona w notatniku | 01 |
+| [lab02](lab02) | Cztery utwory z Wolnych Lektur, korpus News100 i oryginalny wheel tmtoolkit używany do przygotowania poprawki | 02 |
+| [lab03](lab03) | 25 wydań książek i 11 par EN–FR z Projektu Gutenberg | 03, 04 |
+| [lab04](lab04) | Mowy inauguracyjne, dwa wydania książek i angielskie stopwords | 04 |
+| [lab05](lab05) | Książki, mowy i leksykony sentymentu z wcześniejszej paczki Drive | 05 |
+| [embeddings](embeddings) | Oryginalne pliki `train.txt` i `song_hash.txt` zbioru YES | EMB |
+| [topic_modelling](topic_modelling) | Fragmenty wiadomości, lematy, wyniki BERTopic, rzut UMAP i kod eksploratorów z pilota prowadzącego | TM |
+| [nltk](nltk) | WordNet, punkt_tab, angielski tagger i mapowanie części mowy | 05, 06 |
+| [models/spacy](models/spacy) | Modele EN/PL w wersjach używanych przez laboratorium 2 | 02 |
 
-Adresy pobrania, kodowania, rozmiary i sumy SHA-256 znajdują się w [manifest.json](manifest.json). W laboratorium 6 plik BBC jest pobierany z kopii w tym repozytorium, z kontrolą tej samej sumy SHA-256. Laboratorium 1 korzysta z kopii Inwokacji w repozytorium oraz osadzonej kopii zapasowej. Laboratorium 5 pobiera gotową paczkę danych z Drive; tabela Warriner i współautorów w tym katalogu zachowuje pełny plik źródłowy, z którego przygotowano dane do ćwiczeń.
+[manifest.json](manifest.json) zapisuje adresy pochodzenia, rozmiary, sumy SHA-256 i powiązania zasobów z laboratoriami. Paczki zachowują wcześniejsze dane analityczne. W paczce modelowania tematów zaktualizowano opis publikacji na polecenie prowadzącego. Adresy i metadane źródeł artykułów są w tej paczce.
 
-Autorem materiałów kursowych udostępniających te pliki jest Julian Sienkiewicz. Autorami tabeli ocen są Amy Beth Warriner, Victor Kuperman i Marc Brysbaert. Tekst literacki pochodzi z utworu Adama Mickiewicza, a wpisy BBC z forum opisanego w źródłowym laboratorium. Szczegóły pochodzenia i odsyłacze do autorów zasobów znajdują się w [SOURCES.md](../SOURCES.md). [Publikacja o ocenach słów](https://doi.org/10.3758/s13428-012-0314-x) · [Opis zbioru BBC](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_06.html)
+Kod mapy pyLDAvis w paczce modelowania tematów używa symetrycznego solvera `eigh` dla klasycznego MDS. Usuwa to błąd zapisu zespolonych współrzędnych przy nowszym NumPy; model LDA i jego wyniki pozostają takie same.
+
+## Materiały Juliana Sienkiewicza
+
+W `julian_sienkiewicz/` zachowano niezmienione pliki z serwera kursu „Eksploracja Tekstu i Analiza Danych On-line”. Ich autorzy i źródła są opisani w [SOURCES.md](../SOURCES.md). [Materiały kursowe](https://server902672.nazwa.pl/jsienkiewicz/TEXT/)
+
+## Książki do własnych prób
+
+W laboratoriach 3 i 4 można wybrać identyfikatory spośród 25 wydań w tabeli `METADANE`. Funkcja `wczytaj_ksiazke` odczytuje wersje dołączone do repozytorium. Nowe wydania można dołączyć do paczek i manifestu przy rozwijaniu materiałów.
+
+## Autorzy i warunki zasobów
+
+Zasoby zachowują swoich autorów, oznaczenia i warunki udostępniania. Informacje licencyjne i README źródłowych korpusów są zachowane w paczkach i modelach. Dane NRC pochodzą z NRCLex 3.0.0, oceny słów angielskich z pracy Warriner, Kupermana i Brysbaerta, modele z projektu spaCy, a dane WordNet i taggerów z repozytorium NLTK. [Źródła i cytowania](../SOURCES.md)

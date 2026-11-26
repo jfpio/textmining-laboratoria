@@ -27,16 +27,17 @@ Oznaczenia TM i EMB odnoszą się do naszych rozszerzonych bloków zajęć. Powi
 
 Materiały przygotowywano i sprawdzano na Pythonie 3.13. Wystarcza CPU. Szczegóły wersji bibliotek, ewentualnego restartu sesji i źródeł danych opisują komórki danego laboratorium. Wyniki mogą zależeć od wersji bibliotek i losowania.
 
-Część starszych notatników ma dane osadzone. Nowsze pobierają dane z kopii w tym repozytorium, innych adresów źródłowych lub publicznych paczek na Google Drive. Linki i sumy kontrolne znajdują się w kodzie. Modelowanie tematów korzysta z oddzielnej paczki wiadomości przygotowanej do zajęć; opis jej zakresu jest w manifeście paczki. Publiczna wersja wzorcowa tego bloku zawiera uzupełniony kod i odpowiedzi, a interaktywne wyniki odtwarza po uruchomieniu.
+Wszystkie dane i modele językowe potrzebne do ćwiczeń znajdują się w [katalogu data](data/README.md). Notatniki w lokalnym klonie odczytują je z tego katalogu, a w Colabie pobierają kopie z tego repozytorium i sprawdzają sumy SHA-256. Paczki z Drive, duże bloki Base64 i automatyczne pobieranie danych z innych domen zostały zastąpione wspólnym sposobem wczytywania. Biblioteki Pythona są instalowane przez pip.
 
-Kopie Inwokacji, tabeli ocen Warriner i współautorów oraz zbioru BBC znajdują się w [katalogu danych](data/README.md).
+W laboratoriach 3 i 4 do własnych prób dostępnych jest 25 wydań książek z paczki. Informacje o pochodzeniu korpusów, leksykonów i modeli znajdują się w [SOURCES.md](SOURCES.md) oraz [manifeście danych](data/manifest.json). Publiczna wersja wzorcowa modelowania tematów odtwarza wyniki interaktywne po uruchomieniu.
 
 ## Struktura repozytorium
 
 - `notebooks/student/` — osiem notatników ćwiczebnych.
 - `notebooks/reference/` — osiem odpowiadających im wersji wzorcowych.
-- `scripts/validate_notebooks.py` — sprawdzenie formatu notatników, składni kodu i powiązań między wersjami.
-- `data/` — kopie danych z serwera Juliana Sienkiewicza, z adresami źródłowymi i sumami SHA-256.
+- `scripts/data_access.py` — wspólny kod wczytywania danych, dołączony także do samodzielnych notatników Colaba.
+- `scripts/validate_notebooks.py` — sprawdzenie formatu notatników, składni kodu, powiązań i integralności danych.
+- `data/` — wszystkie korpusy, leksykony i modele językowe, z adresami źródłowymi i sumami SHA-256.
 - `SOURCES.md` — autorzy materiałów źródłowych, powiązania tematów oraz źródła danych.
 - `third_party/` — zachowane informacje licencyjne źródeł zewnętrznych.
 
@@ -52,6 +53,7 @@ Sprawdzenie kolekcji:
 
 ```sh
 uv run --python 3.13 python scripts/validate_notebooks.py
+uv run --python 3.13 python scripts/test_data_access.py
 ```
 
 Biblioteki specyficzne dla ćwiczeń są przygotowywane przez odpowiednie notatniki.
