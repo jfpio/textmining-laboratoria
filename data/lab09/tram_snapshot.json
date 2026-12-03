@@ -1,0 +1,87 @@
+{
+  "snapshot_reference_local": "2025-01-08 10:56:00",
+  "timezone": "Europe/Warsaw",
+  "selection": "first_and_last_five_visible_in_course_material",
+  "result": [
+    {
+      "Lines": "36",
+      "Lon": 20.930588,
+      "VehicleNumber": "1252",
+      "Time": "2025-01-03 12:04:05",
+      "Lat": 52.298656,
+      "Brigade": "2"
+    },
+    {
+      "Lines": "18",
+      "Lon": 20.930853,
+      "VehicleNumber": "1276",
+      "Time": "2025-01-08 10:06:16",
+      "Lat": 52.29915,
+      "Brigade": "016"
+    },
+    {
+      "Lines": "28",
+      "Lon": 20.928589,
+      "VehicleNumber": "1282",
+      "Time": "2025-01-07 15:06:26",
+      "Lat": 52.299953,
+      "Brigade": "2"
+    },
+    {
+      "Lines": "18",
+      "Lon": 21.009512,
+      "VehicleNumber": "1284",
+      "Time": "2025-01-08 10:55:55",
+      "Lat": 52.18889,
+      "Brigade": "3"
+    },
+    {
+      "Lines": "28",
+      "Lon": 20.932056,
+      "VehicleNumber": "1286",
+      "Time": "2025-01-08 10:41:47",
+      "Lat": 52.30032,
+      "Brigade": "014"
+    },
+    {
+      "Lines": "2",
+      "Lon": 20.958002,
+      "VehicleNumber": "4281",
+      "Time": "2025-01-08 10:55:55",
+      "Lat": 52.310158,
+      "Brigade": "10"
+    },
+    {
+      "Lines": "33",
+      "Lon": 21.002623,
+      "VehicleNumber": "4282",
+      "Time": "2025-01-08 10:55:57",
+      "Lat": 52.206738,
+      "Brigade": "5"
+    },
+    {
+      "Lines": "33",
+      "Lon": 20.944592,
+      "VehicleNumber": "4283",
+      "Time": "2025-01-08 10:55:56",
+      "Lat": 52.27181,
+      "Brigade": "11"
+    },
+    {
+      "Lines": "16",
+      "Lon": 21.017374,
+      "VehicleNumber": "4284",
+      "Time": "2025-01-08 10:55:55",
+      "Lat": 52.220684,
+      "Brigade": "9"
+    },
+    {
+      "Lines": "16",
+      "Lon": 21.005703,
+      "VehicleNumber": "4285",
+      "Time": "2025-01-08 10:55:59",
+      "Lat": 52.23898,
+      "Brigade": "10"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ def check_notebooks():
     """Check notebook structure, executable syntax and the student/reference pairs."""
     students = sorted(STUDENT_DIR.glob('*.ipynb'))
     references = sorted(REFERENCE_DIR.glob('*.ipynb'))
-    assert len(students) == len(references) == 8, 'Oczekiwano ośmiu par notatników.'
+    assert len(students) == len(references) == 10, 'Oczekiwano dziesięciu par notatników.'
     expected_references = {path.name.replace('_colab.ipynb', '_wzorcowe.ipynb') for path in students}
     assert expected_references == {path.name for path in references}, 'Brakuje odpowiadających wersji wzorcowych.'
     for path in students + references:
@@ -97,8 +97,14 @@ def check_data():
     import zipfile
     for entry in manifest['files']:
         path = ROOT / 'data' / entry['file']
-        if path.suffix == '.gz':
+        if path.name.endswith('.json.gz'):
             json.loads(gzip.decompress(path.read_bytes()))
+        if path.name == 'data_fn.csv.gz':
+            with gzip.open(path, 'rt', encoding='utf-8-sig', newline='') as handle:
+                reader = csv.DictReader(handle)
+                assert {'id', 'title', 'text', 'label'}.issubset(reader.fieldnames)
+                labels = [row['label'] for row in reader]
+                assert len(labels) == 2000 and set(labels) == {'0', '1'}
         if path.suffix == '.zip':
             with zipfile.ZipFile(path) as archive:
                 assert archive.testzip() is None, f'Uszkodzone archiwum {path.name}.'

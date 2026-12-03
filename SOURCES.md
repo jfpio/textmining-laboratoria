@@ -14,6 +14,8 @@ Głównym źródłem programu laboratoriów są materiały **Juliana Sienkiewicz
 | 06 · WordNet i uczenie pod nadzorem | [Laboratorium 6](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_06.html) |
 | TM · modelowanie tematów | [Laboratorium 7](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_07.html) i [BERTopic z laboratorium 8](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_08.html) |
 | EMB · embeddingi utworów | Temat Word2Vec z [laboratorium 8](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_08.html), przykład muzyczny z książki opisanej poniżej |
+| 09 · analiza danych online | [Laboratorium 9](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_09.html) |
+| 10 · fake news | [Laboratorium 10](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_10.html) |
 
 Za przygotowanie adaptacji do tych zajęć odpowiada **Jan Piotrowski**. Zmieniono przebieg ćwiczeń, dodano pytania interpretacyjne, przygotowano warianty ćwiczebne i wzorcowe oraz dostosowano kod do używanych środowisk. Źródła i szczegóły zmian są również opisane w końcowych sekcjach notatników.
 
@@ -29,6 +31,8 @@ Za przygotowanie adaptacji do tych zajęć odpowiada **Jan Piotrowski**. Zmienio
 - **NRC / Saif M. Mohammad i Peter D. Turney** — leksykon skojarzeń emocjonalnych używany w laboratorium 5, w wersji dołączonej do NRCLex 3.0.0. [NRC Emotion Lexicon i warunki użycia](https://www.saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm)
 - **Amy Beth Warriner, Victor Kuperman i Marc Brysbaert** — oceny walencji i pobudzenia słów angielskich. [Publikacja z 2013 r.](https://doi.org/10.3758/s13428-012-0314-x)
 - **Forum BBC** — zbiór `data_bbc.csv` udostępniony w materiałach Juliana Sienkiewicza. Opis źródłowy podaje automatyczne pochodzenie etykiet. [Laboratorium opisujące dane](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_06.html)
+- **Reddit, ZTM i Otwarte Dane Warszawy** — metadane 30 wątków i 10 pozycji pojazdów przepisane z tabel źródłowych oraz kopia pliku przystanków. [Tabele źródłowe](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_09.html) · [Plik przystanków](https://www.if.pw.edu.pl/~julas/TEXT/lab/stops.txt)
+- **Wiadomości z etykietami fake/true** — 2000 rekordów z pliku Juliana Sienkiewicza. Jego opis wskazuje na Kaggle jako źródło i zaznacza brak pełnego opisu sposobu nadania etykiet. [Opis zbioru](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_10.html) · [Oryginalny plik](https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/data_fn.csv)
 - **Pilot modelowania tematów przygotowany przez prowadzącego** — próbka wiadomości RMF24, TVP Info i Zero.pl. Pochodzenie dokumentów, zakres fragmentów i informacje o przetwarzaniu zawiera paczka danych używana przez notatnik.
 
 Informacje o autorach, cytowaniu i warunkach korzystania z poszczególnych zasobów znajdują się w podanych źródłach, opisach danych i zachowanych plikach licencyjnych.

@@ -265,6 +265,54 @@
       "laboratories": [
         "TM"
       ]
+    },
+    {
+      "file": "lab09/reddit_threads.json",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_09.html",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/reddit_threads.json",
+      "retrieved_at": "2026-12-03",
+      "bytes": 3920,
+      "sha256": "4a6a30c94bbeddd1b51d6007ea1d246181acb76a107301f4604d3e0981b905be",
+      "description": "30 wątków Reddita z tabeli źródłowej; wyłącznie publiczne identyfikatory i statystyki.",
+      "laboratories": [
+        "09"
+      ]
+    },
+    {
+      "file": "lab09/stops.txt",
+      "source_url": "https://www.if.pw.edu.pl/~julas/TEXT/lab/stops.txt",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/stops.txt",
+      "retrieved_at": "2026-12-03",
+      "bytes": 1405812,
+      "sha256": "4ffb6e917ded8f361e017f25ac72520d8b69f3167da2691263832c5bcd801d57",
+      "description": "Oryginalny plik danych przystankowych ZTM podlinkowany przez Juliana Sienkiewicza.",
+      "laboratories": [
+        "09"
+      ]
+    },
+    {
+      "file": "lab09/tram_snapshot.json",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/textp_09.html",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/tram_snapshot.json",
+      "retrieved_at": "2026-12-03",
+      "bytes": 1881,
+      "sha256": "ba52b157ebaf16160736037504785a0c05d667422e9978dfb74910e9f655dc44",
+      "description": "10 widocznych rekordów z przykładowej odpowiedzi API miasta, z zachowaniem czasu pomiaru.",
+      "laboratories": [
+        "09"
+      ]
+    },
+    {
+      "file": "lab10/data_fn.csv.gz",
+      "source_url": "https://server902672.nazwa.pl/jsienkiewicz/TEXT/lab/data_fn.csv",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab10/data_fn.csv.gz",
+      "retrieved_at": "2026-12-03",
+      "bytes": 3631290,
+      "sha256": "09881ec4dc8d21ba1155dd64416b93814ded5eb409615d99794dac945a253b7a",
+      "description": "Oryginalna próbka 2000 wiadomości z laboratorium Juliana Sienkiewicza, skompresowana bez zmiany CSV.",
+      "laboratories": [
+        "10"
+      ]
     }
   ]
 }

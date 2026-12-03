@@ -18,6 +18,8 @@ Oznaczenia TM i EMB odnoszą się do naszych rozszerzonych bloków zajęć. Powi
 | 06 | WordNet i sentyment pod nadzorem | [Colab](https://colab.research.google.com/github/jfpio/textmining-laboratoria/blob/main/notebooks/student/laboratorium_06_colab.ipynb) · [plik](notebooks/student/laboratorium_06_colab.ipynb) | [Wzorzec](notebooks/reference/laboratorium_06_wzorcowe.ipynb) |
 | TM | Modelowanie tematów · LDA i BERTopic | [Colab](https://colab.research.google.com/github/jfpio/textmining-laboratoria/blob/main/notebooks/student/laboratorium_topic_modelling_colab.ipynb) · [plik](notebooks/student/laboratorium_topic_modelling_colab.ipynb) | [Wzorzec](notebooks/reference/laboratorium_topic_modelling_wzorcowe.ipynb) |
 | EMB | Embeddingi i rekomendacje utworów | [Colab](https://colab.research.google.com/github/jfpio/textmining-laboratoria/blob/main/notebooks/student/laboratorium_embeddingi_colab.ipynb) · [plik](notebooks/student/laboratorium_embeddingi_colab.ipynb) | [Wzorzec](notebooks/reference/laboratorium_embeddingi_wzorcowe.ipynb) |
+| 09 | Analiza danych online · Reddit, przystanki i tramwaje | [Colab](https://colab.research.google.com/github/jfpio/textmining-laboratoria/blob/main/notebooks/student/laboratorium_09_colab.ipynb) · [plik](notebooks/student/laboratorium_09_colab.ipynb) | [Wzorzec](notebooks/reference/laboratorium_09_wzorcowe.ipynb) |
+| 10 | Fake news · cechy stylu i TF-IDF | [Colab](https://colab.research.google.com/github/jfpio/textmining-laboratoria/blob/main/notebooks/student/laboratorium_10_colab.ipynb) · [plik](notebooks/student/laboratorium_10_colab.ipynb) | [Wzorzec](notebooks/reference/laboratorium_10_wzorcowe.ipynb) |
 
 ## Uruchamianie
 
@@ -33,8 +35,8 @@ W laboratoriach 3 i 4 do własnych prób dostępnych jest 25 wydań książek z 
 
 ## Struktura repozytorium
 
-- `notebooks/student/` — osiem notatników ćwiczebnych.
-- `notebooks/reference/` — osiem odpowiadających im wersji wzorcowych.
+- `notebooks/student/` — dziesięć notatników ćwiczebnych.
+- `notebooks/reference/` — dziesięć odpowiadających im wersji wzorcowych.
 - `scripts/data_access.py` — wspólny kod wczytywania danych, dołączony także do samodzielnych notatników Colaba.
 - `scripts/validate_notebooks.py` — sprawdzenie formatu notatników, składni kodu, powiązań i integralności danych.
 - `data/` — wszystkie korpusy, leksykony i modele językowe, z adresami źródłowymi i sumami SHA-256.

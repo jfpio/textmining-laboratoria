@@ -10,6 +10,8 @@ Katalog zawiera wszystkie korpusy, leksykony i modele językowe potrzebne do prz
 | [lab03](lab03) | 25 wydań książek i 11 par EN–FR z Projektu Gutenberg | 03, 04 |
 | [lab04](lab04) | Mowy inauguracyjne, dwa wydania książek i angielskie stopwords | 04 |
 | [lab05](lab05) | Książki, mowy i leksykony sentymentu z wcześniejszej paczki Drive | 05 |
+| [lab09](lab09) | Metadane wątków Reddita, przystanki ZTM i wycinek archiwalnych pozycji tramwajów | 09 |
+| [lab10](lab10) | Oryginalny plik z 2000 wiadomościami i etykietami klasy, skompresowany gzipem | 10 |
 | [embeddings](embeddings) | Oryginalne pliki `train.txt` i `song_hash.txt` zbioru YES | EMB |
 | [topic_modelling](topic_modelling) | Fragmenty wiadomości, lematy, wyniki BERTopic, rzut UMAP i kod eksploratorów z pilota prowadzącego | TM |
 | [nltk](nltk) | WordNet, punkt_tab, angielski tagger i mapowanie części mowy | 05, 06 |
