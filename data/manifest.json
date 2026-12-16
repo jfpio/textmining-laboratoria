@@ -313,6 +313,18 @@
       "laboratories": [
         "10"
       ]
+    },
+    {
+      "file": "lab09/warsaw_basemap.jpeg",
+      "source_url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&SRS=EPSG%3A4326&BBOX=20.60%2C51.99%2C21.45%2C52.52&WIDTH=1300&HEIGHT=1300&FORMAT=image%2Fjpeg&LAYERS=Raster&STYLES=&TRANSPARENT=FALSE",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/warsaw_basemap.jpeg",
+      "retrieved_at": "2026-12-16",
+      "bytes": 419437,
+      "sha256": "25ca0c4168e90b9ca17e8e442c42c79e3b39eda327316d524318fdd91ae481ce",
+      "laboratories": [
+        "09"
+      ],
+      "description": "Ortofotomapa Warszawy i okolic z Geoportalu (GUGiK). Obraz WMS przeliczony do Web Mercator. Granice [SW, NE] w WGS84: [[51.99, 20.60], [52.52, 21.45]]."
     }
   ]
 }
