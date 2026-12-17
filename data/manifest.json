@@ -325,6 +325,43 @@
         "09"
       ],
       "description": "Ortofotomapa Warszawy i okolic z Geoportalu (GUGiK). Obraz WMS przeliczony do Web Mercator. Granice [SW, NE] w WGS84: [[51.99, 20.60], [52.52, 21.45]]."
+    },
+    {
+      "file": "lab09/tram_trip_2026-12-17.csv",
+      "source_url": "https://dane.um.warszawa.pl/api/action/get_ztm_lokalizacja_pojazdow",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/tram_trip_2026-12-17.csv",
+      "retrieved_at": "2026-12-17",
+      "bytes": 3140,
+      "sha256": "77215d4ad9a09a1096539935aeda0ba3872e5f15f584f703c5bbfb0c35fc36d7",
+      "laboratories": [
+        "09"
+      ],
+      "description": "25 pomiarów GPS jednego tramwaju (wagon 4206, linia 2, brygada 3) z Otwarte Dane Warszawy / ZTM. Kolejne zapytania co minutę. Czasy w CSV w UTC."
+    },
+    {
+      "file": "lab09/live-2026-12-17/tram_changes.csv",
+      "source_url": "https://dane.um.warszawa.pl/api/action/get_ztm_lokalizacja_pojazdow",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/live-2026-12-17/tram_changes.csv",
+      "retrieved_at": "2026-12-17",
+      "bytes": 273429,
+      "sha256": "9c24138150ac422a374e1dc3bae214759b6fb9f063a9f440b8f1f34efb34b99f",
+      "laboratories": [
+        "09"
+      ],
+      "description": "Odcinki wyznaczone z 13 migawek co 5 s. Porównanie prędkości odcinkowych i uśrednionych w pracy domowej 7."
+    },
+    {
+      "file": "lab09/tram_snapshots_2026-12-17.csv",
+      "source_url": "https://dane.um.warszawa.pl/api/action/get_ztm_lokalizacja_pojazdow",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/tram_snapshots_2026-12-17.csv",
+      "retrieved_at": "2026-12-17",
+      "bytes": 805811,
+      "sha256": "cdd3d9df9f12585601faffbacfda1f88b6e13be1027f5d1416cd29cf8679b46b",
+      "laboratories": [
+        "09"
+      ],
+      "description": "Wszystkie pozycje z 25 migawek minutowych. Źródło przejazdu wykorzystanego w pracy domowej 7.",
+      "usage": "source_backup"
     }
   ]
 }
