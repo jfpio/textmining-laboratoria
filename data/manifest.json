@@ -362,6 +362,19 @@
       ],
       "description": "Wszystkie pozycje z 25 migawek minutowych. Źródło przejazdu wykorzystanego w pracy domowej 7.",
       "usage": "source_backup"
+    },
+    {
+      "file": "lab09/tracks_near_tram_4118.geojson",
+      "source_url": "https://api.openstreetmap.org/api/0.6/map?bbox=21.0030%2C52.2825%2C21.0105%2C52.2900",
+      "mirror_url": "https://raw.githubusercontent.com/jfpio/textmining-laboratoria/main/data/lab09/tracks_near_tram_4118.geojson",
+      "retrieved_at": "2026-12-17",
+      "bytes": 3583,
+      "sha256": "b12cb2837c51caf6189ad3708a0d408f33f8cd160d2072d07ba503146bbc1bb5",
+      "laboratories": [
+        "09"
+      ],
+      "description": "Wycinek linii railway=tram z OpenStreetMap w pobliżu trzech odczytów wagonu 4118. © współtwórcy OpenStreetMap, ODbL.",
+      "license_url": "https://www.openstreetmap.org/copyright"
     }
   ]
 }
